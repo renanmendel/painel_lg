@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* força altura e fundo global */
+html, body, #root { height: 100%; }
+body { background-color: #E9D5FF; } /* lilás (equivalente ao bg-purple-200) */
